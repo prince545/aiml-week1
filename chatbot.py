@@ -15,4 +15,4 @@ while True:
         model="llama-3.3-70b-versatile", messages=messages)
     reply = res.choices[0].message.content
     messages.append({"role": "assistant", "content": reply})
-    print(f"AI: {reply}")
+    print(f"AI: {reply}") //
